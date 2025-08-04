@@ -1,32 +1,6 @@
-# How to Run the Project
-
-## Backend (FastAPI)
-
-1. Open a terminal in the project root directory.
-2. Run the following command to start the backend server:
-
-```bash
-uvicorn src.api.main:app --reload --host 0.0.0.0 --port 8000
-```
-
-- The backend will be available at: http://localhost:8000
-
-## Frontend (Streamlit)
-
-1. Open a new terminal window.
-2. Run the following command to start the frontend:
-
-```bash
-python src/frontend/start_frontend.py
-```
-
-- The frontend will be available at: http://localhost:8501
-
----
-
-Make sure the backend is running before starting the frontend.
 
 # How to Run the Project (using uv)
+# Add the api keys in the .env files follow .env.example
 
 ## Initialize uv
 
