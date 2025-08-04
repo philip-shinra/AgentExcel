@@ -1,0 +1,1683 @@
+2025-08-03 21:06:10,671 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:06:10,694 - excel_agent.__main__ - INFO - <module>:25 - Azure endpoint configured: https://gpt-test-philip.openai.azure.com/
+2025-08-03 21:06:10,695 - excel_agent.__main__ - INFO - <module>:26 - Azure OpenAI client initialization starting
+2025-08-03 21:06:11,216 - excel_agent.__main__ - INFO - <module>:35 - Azure OpenAI client configured successfully
+2025-08-03 21:06:11,216 - excel_agent.__main__ - INFO - load_config_yaml:48 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:06:11,228 - excel_agent.__main__ - INFO - load_config_yaml:52 - Configuration loaded successfully
+2025-08-03 21:06:11,228 - excel_agent.__main__ - INFO - <module>:63 - Initializing main agent
+2025-08-03 21:06:11,228 - excel_agent.__main__ - INFO - <module>:69 - Main agent initialized successfully
+2025-08-03 21:06:11,228 - excel_agent.__main__ - INFO - <module>:101 - ============================================================
+2025-08-03 21:06:11,229 - excel_agent.__main__ - INFO - <module>:102 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:06:11,229 - excel_agent.__main__ - INFO - <module>:103 - ============================================================
+2025-08-03 21:06:11,229 - excel_agent.__main__ - INFO - <module>:104 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:06:11,475 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:06:11,495 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:06:11,496 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:06:11,496 - excel_agent.__main__ - INFO - <module>:106 - Successfully loaded 2 dataframes
+2025-08-03 21:06:11,496 - excel_agent.__main__ - INFO - <module>:107 - Starting agent execution
+2025-08-03 21:06:11,496 - excel_agent.__main__ - INFO - run_agent:76 - Starting agent execution
+2025-08-03 21:06:11,497 - excel_agent.__main__ - INFO - run_agent:83 - PRINTING RULES
+2025-08-03 21:06:11,502 - excel_agent.__main__ - INFO - run_agent:84 -                                                                                                        Rules
+0                          1. MR which has sold drug Harmone drug type , should get 30% extra on base salary
+1  2.  Base salary of MR is decided by the amount of drugs he has sold , by selling one drug he makes Rs 10 
+2025-08-03 21:07:02,957 - excel_agent.__main__ - INFO - run_agent:87 - User query received: which MR has the highest salary ?
+2025-08-03 21:07:02,960 - excel_agent.__main__ - INFO - run_agent:93 - Running agent with user prompt
+2025-08-03 21:07:08,215 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:07:08,216 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:07:08,217 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 33 characters
+2025-08-03 21:07:09,188 - excel_agent.__main__ - INFO - run_agent:95 - Agent execution completed
+2025-08-03 21:07:09,188 - excel_agent.__main__ - INFO - run_agent:96 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (str):
+    The Medical Representative (MR) with the highest salary is **MR055**, based on the quantity of drugs sold.
+- 4 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:07:59,097 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:07:59,119 - excel_agent.__main__ - INFO - <module>:25 - Azure endpoint configured: https://gpt-test-philip.openai.azure.com/
+2025-08-03 21:07:59,119 - excel_agent.__main__ - INFO - <module>:26 - Azure OpenAI client initialization starting
+2025-08-03 21:07:59,640 - excel_agent.__main__ - INFO - <module>:35 - Azure OpenAI client configured successfully
+2025-08-03 21:07:59,640 - excel_agent.__main__ - INFO - load_config_yaml:48 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:07:59,642 - excel_agent.__main__ - INFO - load_config_yaml:52 - Configuration loaded successfully
+2025-08-03 21:07:59,642 - excel_agent.__main__ - INFO - <module>:63 - Initializing main agent
+2025-08-03 21:07:59,642 - excel_agent.__main__ - INFO - <module>:70 - Main agent initialized successfully
+2025-08-03 21:07:59,642 - excel_agent.__main__ - INFO - <module>:100 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:07:59,643 - excel_agent.__main__ - INFO - <module>:101 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:07:59,884 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:07:59,903 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:07:59,904 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:07:59,904 - excel_agent.__main__ - INFO - <module>:103 - Successfully loaded 2 dataframes
+2025-08-03 21:07:59,905 - excel_agent.__main__ - INFO - <module>:104 - Starting agent execution
+2025-08-03 21:07:59,905 - excel_agent.__main__ - INFO - run_agent:77 - Starting agent execution
+2025-08-03 21:08:15,227 - excel_agent.__main__ - INFO - run_agent:85 - User query received: which MR has the highest salary ?
+2025-08-03 21:08:15,234 - excel_agent.__main__ - INFO - run_agent:91 - Running agent with user prompt
+2025-08-03 21:09:20,881 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:09:20,903 - excel_agent.__main__ - INFO - <module>:25 - Azure endpoint configured: https://gpt-test-philip.openai.azure.com/
+2025-08-03 21:09:20,903 - excel_agent.__main__ - INFO - <module>:26 - Azure OpenAI client initialization starting
+2025-08-03 21:09:21,427 - excel_agent.__main__ - INFO - <module>:35 - Azure OpenAI client configured successfully
+2025-08-03 21:09:21,428 - excel_agent.__main__ - INFO - load_config_yaml:48 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:09:21,429 - excel_agent.__main__ - INFO - load_config_yaml:52 - Configuration loaded successfully
+2025-08-03 21:09:21,429 - excel_agent.__main__ - INFO - <module>:63 - Initializing main agent
+2025-08-03 21:09:21,429 - excel_agent.__main__ - INFO - <module>:70 - Main agent initialized successfully
+2025-08-03 21:09:21,429 - excel_agent.__main__ - INFO - <module>:100 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:09:21,429 - excel_agent.__main__ - INFO - <module>:101 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:09:21,738 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:09:21,757 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:09:21,758 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:09:21,758 - excel_agent.__main__ - INFO - <module>:103 - Successfully loaded 2 dataframes
+2025-08-03 21:09:21,758 - excel_agent.__main__ - INFO - <module>:104 - Starting agent execution
+2025-08-03 21:09:21,759 - excel_agent.__main__ - INFO - run_agent:77 - Starting agent execution
+2025-08-03 21:09:40,420 - excel_agent.__main__ - INFO - run_agent:85 - User query received: what HR has the maximum earning ?
+2025-08-03 21:09:40,428 - excel_agent.__main__ - INFO - run_agent:91 - Running agent with user prompt
+2025-08-03 21:09:45,587 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:09:45,589 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:09:45,590 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 5 characters
+2025-08-03 21:09:53,157 - excel_agent.__main__ - INFO - run_agent:93 - Agent execution completed
+2025-08-03 21:09:53,158 - excel_agent.__main__ - INFO - run_agent:94 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "The Medical Representative with the maximum earning based on quantity sold is MR055.",
+      "reasoning": "To determine which Medical Representative (MR) has the maximum earning, I assumed that earnings are directly related to the `Quantity_Sold` of drugs. Therefore, totaling the quantity sold for each MR would provide their earnings. The MR with the highest total quantity sold is considered to have the maximum earning.",
+      "steps_taken": "1. Grouped the DataFrame by `MR_ID`.\n2. Summed the `Quantity_Sold` for each MR.\n3. Identified the MR with the highest total using `idxmax()`, which returned MR055."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:10:11,919 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:10:11,943 - excel_agent.__main__ - INFO - <module>:25 - Azure endpoint configured: https://gpt-test-philip.openai.azure.com/
+2025-08-03 21:10:11,943 - excel_agent.__main__ - INFO - <module>:26 - Azure OpenAI client initialization starting
+2025-08-03 21:10:12,462 - excel_agent.__main__ - INFO - <module>:35 - Azure OpenAI client configured successfully
+2025-08-03 21:10:12,462 - excel_agent.__main__ - INFO - load_config_yaml:48 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:10:12,464 - excel_agent.__main__ - INFO - load_config_yaml:52 - Configuration loaded successfully
+2025-08-03 21:10:12,464 - excel_agent.__main__ - INFO - <module>:63 - Initializing main agent
+2025-08-03 21:10:12,464 - excel_agent.__main__ - INFO - <module>:70 - Main agent initialized successfully
+2025-08-03 21:10:12,464 - excel_agent.__main__ - INFO - <module>:100 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:10:12,465 - excel_agent.__main__ - INFO - <module>:101 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:10:12,722 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:10:12,740 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:10:12,741 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:10:12,742 - excel_agent.__main__ - INFO - <module>:103 - Successfully loaded 2 dataframes
+2025-08-03 21:10:12,742 - excel_agent.__main__ - INFO - <module>:104 - Starting agent execution
+2025-08-03 21:10:12,742 - excel_agent.__main__ - INFO - run_agent:77 - Starting agent execution
+2025-08-03 21:10:25,735 - excel_agent.__main__ - INFO - run_agent:85 - User query received: which MR has the highest earning , also consider bonus rules 
+2025-08-03 21:10:25,743 - excel_agent.__main__ - INFO - run_agent:91 - Running agent with user prompt
+2025-08-03 21:10:30,215 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:10:30,216 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:10:30,217 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 5 characters
+2025-08-03 21:10:31,984 - excel_agent.__main__ - INFO - run_agent:93 - Agent execution completed
+2025-08-03 21:10:31,985 - excel_agent.__main__ - INFO - run_agent:94 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "The Medical Representative (MR) with the highest earning, considering the bonus rules, is MR043.",
+      "reasoning": "To find the MR with the highest earning, we calculated the total earnings by considering the base earnings (Quantity_Sold) and added a 5% bonus for those who sold Hormone drug types. We then identified the MR with the maximum total earnings.",
+      "steps_taken": "1. Identified entries with Hormone drug type for bonus calculation.\n2. Calculated the 5% bonus for Hormone drug type sales.\n3. Added this bonus to the base earnings (Quantity_Sold) to compute Total_Earnings.\n4. Found the MR_ID with the highest Total_Earnings value."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:16:27,189 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:16:27,216 - excel_agent.__main__ - INFO - <module>:27 - Azure endpoint configured: https://gpt-test-philip.openai.azure.com/
+2025-08-03 21:16:27,216 - excel_agent.__main__ - INFO - <module>:28 - Azure OpenAI client initialization starting
+2025-08-03 21:16:27,746 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:16:27,746 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:16:27,748 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:16:27,748 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:16:27,748 - excel_agent.__main__ - INFO - <module>:72 - Main agent initialized successfully
+2025-08-03 21:16:27,748 - excel_agent.__main__ - INFO - <module>:102 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:16:27,748 - excel_agent.__main__ - INFO - <module>:103 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:16:28,039 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:16:28,060 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:16:28,061 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:16:28,061 - excel_agent.__main__ - INFO - <module>:105 - Successfully loaded 2 dataframes
+2025-08-03 21:16:28,061 - excel_agent.__main__ - INFO - <module>:106 - Starting agent execution
+2025-08-03 21:16:28,062 - excel_agent.__main__ - INFO - run_agent:79 - Starting agent execution
+2025-08-03 21:19:00,738 - excel_agent.__main__ - INFO - run_agent:87 - User query received: how many zones are there ?
+2025-08-03 21:19:00,745 - excel_agent.__main__ - INFO - run_agent:93 - Running agent with user prompt
+2025-08-03 21:19:04,095 - openai.agents - ERROR - get_response:135 - Error getting response: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}. (request_id: None)
+2025-08-03 21:19:37,741 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:19:37,763 - excel_agent.__main__ - INFO - <module>:27 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:19:37,763 - excel_agent.__main__ - INFO - <module>:28 - Azure OpenAI client initialization starting
+2025-08-03 21:19:38,280 - excel_agent.__main__ - INFO - <module>:39 - Azure OpenAI client configured successfully
+2025-08-03 21:19:38,281 - excel_agent.__main__ - INFO - load_config_yaml:52 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:19:38,282 - excel_agent.__main__ - INFO - load_config_yaml:56 - Configuration loaded successfully
+2025-08-03 21:19:38,282 - excel_agent.__main__ - INFO - <module>:67 - Initializing main agent
+2025-08-03 21:19:38,282 - excel_agent.__main__ - INFO - <module>:74 - Main agent initialized successfully
+2025-08-03 21:19:38,283 - excel_agent.__main__ - INFO - <module>:104 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:19:38,283 - excel_agent.__main__ - INFO - <module>:105 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:19:38,517 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:19:38,535 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:19:38,536 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:19:38,536 - excel_agent.__main__ - INFO - <module>:107 - Successfully loaded 2 dataframes
+2025-08-03 21:19:38,537 - excel_agent.__main__ - INFO - <module>:108 - Starting agent execution
+2025-08-03 21:19:38,537 - excel_agent.__main__ - INFO - run_agent:81 - Starting agent execution
+2025-08-03 21:19:41,766 - excel_agent.__main__ - INFO - run_agent:89 - User query received: HI
+2025-08-03 21:19:41,774 - excel_agent.__main__ - INFO - run_agent:95 - Running agent with user prompt
+2025-08-03 21:19:44,149 - openai.agents - ERROR - get_response:135 - Error getting response: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}. (request_id: None)
+2025-08-03 21:24:22,702 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:24:22,724 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:24:22,724 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:24:40,730 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:24:40,752 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:24:40,753 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:24:49,462 - excel_agent.__main__ - INFO - <module>:50 - Azure OpenAI client configured successfully
+2025-08-03 21:24:49,463 - excel_agent.__main__ - INFO - load_config_yaml:63 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:24:49,463 - excel_agent.__main__ - INFO - load_config_yaml:67 - Configuration loaded successfully
+2025-08-03 21:24:49,463 - excel_agent.__main__ - INFO - <module>:78 - Initializing main agent
+2025-08-03 21:24:49,465 - excel_agent.__main__ - INFO - <module>:85 - Main agent initialized successfully
+2025-08-03 21:24:49,465 - excel_agent.__main__ - INFO - <module>:115 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:24:49,465 - excel_agent.__main__ - INFO - <module>:116 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:24:49,699 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:24:49,718 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:24:49,718 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:24:49,720 - excel_agent.__main__ - INFO - <module>:118 - Successfully loaded 2 dataframes
+2025-08-03 21:24:49,720 - excel_agent.__main__ - INFO - <module>:119 - Starting agent execution
+2025-08-03 21:24:49,720 - excel_agent.__main__ - INFO - run_agent:92 - Starting agent execution
+2025-08-03 21:25:20,198 - excel_agent.__main__ - INFO - run_agent:100 - User query received: hi 
+2025-08-03 21:25:20,206 - excel_agent.__main__ - INFO - run_agent:106 - Running agent with user prompt
+2025-08-03 21:25:22,727 - openai.agents - ERROR - get_response:135 - Error getting response: Error code: 404 - {'error': {'code': 'DeploymentNotFound', 'message': 'The API deployment for this resource does not exist. If you created the deployment within the last 5 minutes, please wait a moment and try again.'}}. (request_id: None)
+2025-08-03 21:25:31,362 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:25:31,383 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:25:31,383 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:25:31,897 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:25:31,898 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:25:31,898 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:25:31,898 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:25:31,899 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:25:31,899 - excel_agent.__main__ - INFO - <module>:103 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:25:31,899 - excel_agent.__main__ - INFO - <module>:104 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:25:32,136 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:25:32,155 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:25:32,156 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:25:32,156 - excel_agent.__main__ - INFO - <module>:106 - Successfully loaded 2 dataframes
+2025-08-03 21:25:32,156 - excel_agent.__main__ - INFO - <module>:107 - Starting agent execution
+2025-08-03 21:25:32,156 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:25:38,563 - excel_agent.__main__ - INFO - run_agent:88 - User query received: how many rows are there ?
+2025-08-03 21:25:38,571 - excel_agent.__main__ - INFO - run_agent:94 - Running agent with user prompt
+2025-08-03 21:25:41,846 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:25:41,847 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:25:41,847 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 3 characters
+2025-08-03 21:25:43,385 - excel_agent.__main__ - INFO - run_agent:96 - Agent execution completed
+2025-08-03 21:25:43,385 - excel_agent.__main__ - INFO - run_agent:97 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "There are 500 rows in the DataFrame.",
+      "reasoning": "To find the number of rows, I used the len() function on the DataFrame, which returns the total count of rows present.",
+      "steps_taken": "I ran the code: len(df) to get the total number of rows."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:25:49,952 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:25:49,975 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:25:49,975 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:25:50,488 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:25:50,488 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:25:50,489 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:25:50,489 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:25:50,490 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:25:50,490 - excel_agent.__main__ - INFO - <module>:103 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:25:50,490 - excel_agent.__main__ - INFO - <module>:104 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:25:50,720 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 2 sheets: ['medical_representative_data', 'Rules']
+2025-08-03 21:25:50,738 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:25:50,738 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:25:50,740 - excel_agent.__main__ - INFO - <module>:106 - Successfully loaded 2 dataframes
+2025-08-03 21:25:50,740 - excel_agent.__main__ - INFO - <module>:107 - Starting agent execution
+2025-08-03 21:25:50,740 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:26:07,681 - excel_agent.__main__ - INFO - run_agent:88 - User query received: can you tell me which MR is the highest earner , along with the bonus 
+2025-08-03 21:26:07,689 - excel_agent.__main__ - INFO - run_agent:94 - Running agent with user prompt
+2025-08-03 21:26:13,753 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:26:13,754 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:26:13,768 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'pd' is not defined
+2025-08-03 21:26:16,489 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:26:16,490 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:26:16,509 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 89 characters
+2025-08-03 21:26:20,154 - excel_agent.__main__ - INFO - run_agent:96 - Agent execution completed
+2025-08-03 21:26:20,154 - excel_agent.__main__ - INFO - run_agent:97 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "The MR who is the highest earner is MR063, with a total earnings of 6380 units, including a bonus of 5380 units.",
+      "reasoning": "To determine the highest earner, I calculated the base salary (1000 units if total sales >200, else 700) and bonus (10 units per Hormone drug sold above 200) for each MR. The MR with the highest combined total (base + bonus) is MR063, whose large bonus is from high Hormone drug sales.",
+      "steps_taken": "1. Grouped data by MR_ID to aggregate total and Hormone drug sales. \n2. Calculated base salary and bonus for each MR using assumed business logic. \n3. Created a summary DataFrame and sorted it to identify the MR with the highest total earnings."
+    }
+- 5 new item(s)
+- 3 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:29:16,105 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:29:16,128 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:29:16,130 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:29:16,643 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:29:16,645 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:29:16,645 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:29:16,645 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:29:16,646 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:29:16,646 - excel_agent.__main__ - INFO - <module>:106 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:29:16,646 - excel_agent.__main__ - INFO - <module>:107 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:29:16,890 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 21:29:16,946 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:29:16,947 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:29:16,949 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 21:29:16,949 - excel_agent.__main__ - INFO - <module>:109 - Successfully loaded 3 dataframes
+2025-08-03 21:29:16,949 - excel_agent.__main__ - INFO - <module>:110 - Starting agent execution
+2025-08-03 21:29:16,949 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:29:54,027 - excel_agent.__main__ - INFO - run_agent:91 - User query received: who has earned the maximum salary , including bonus ? also state the salary and reason 
+2025-08-03 21:29:54,028 - excel_agent.__main__ - INFO - run_agent:97 - Running agent with user prompt
+2025-08-03 21:30:00,950 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-03 21:30:00,951 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:30:00,954 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 110 characters
+2025-08-03 21:30:04,728 - excel_agent.__main__ - INFO - run_agent:99 - Agent execution completed
+2025-08-03 21:30:04,728 - excel_agent.__main__ - INFO - run_agent:100 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "MR_ID: MR055\nTotal Salary: Rs 43,849\nEarned 30% bonus on the base salary because this MR sold \"Hormone\" drug type.",
+      "reasoning": "The MR with the highest total salary was determined by first calculating the total drugs sold by each MR, multiplying that by Rs 10 for the base salary, and then adding a 30% bonus if the MR had ever sold a 'Hormone' type drug. The result shows that MR055 earned the highest salary and also qualifies for the 30% bonus due to selling Hormone drugs.",
+      "steps_taken": "1. Grouped the data by MR_ID to sum up 'Quantity_Sold' for each MR.\n2. Checked which MRs sold at least one 'Hormone' drug to flag eligibility for the bonus.\n3. Calculated base salary as Quantity_Sold x Rs 10.\n4. Added a 30% bonus for eligible MRs.\n5. Identified the MR with the maximum total salary and reported result along with the reason."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:31:37,454 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:31:37,476 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:31:37,477 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:31:37,991 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:31:37,991 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:31:37,992 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:31:37,993 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:31:37,993 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:31:37,994 - excel_agent.__main__ - INFO - <module>:106 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:31:37,994 - excel_agent.__main__ - INFO - <module>:107 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:31:38,232 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 21:31:38,289 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:31:38,290 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:31:38,292 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 21:31:38,292 - excel_agent.__main__ - INFO - <module>:109 - Successfully loaded 3 dataframes
+2025-08-03 21:31:38,293 - excel_agent.__main__ - INFO - <module>:110 - Starting agent execution
+2025-08-03 21:31:38,293 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:32:04,025 - excel_agent.__main__ - INFO - run_agent:91 - User query received: which MR has the highest salary including the bonuses , also state the reason , and total salary ?
+2025-08-03 21:32:04,025 - excel_agent.__main__ - INFO - run_agent:97 - Running agent with user prompt
+2025-08-03 21:32:10,227 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:32:10,228 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:32:10,229 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 210 characters
+2025-08-03 21:32:13,423 - excel_agent.__main__ - INFO - run_agent:99 - Agent execution completed
+2025-08-03 21:32:13,424 - excel_agent.__main__ - INFO - run_agent:100 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "MR068 has the highest total salary, which is Rs 8530.",
+      "reasoning": "I calculated total salaries based on the rule: Rs 10 per drug quantity sold. For those who sold Hormone drugs, I applied an extra 30% bonus to the portion of their sales that are Hormones. I then found the MR with the greatest total (salary + bonus).",
+      "steps_taken": "1. Calculated the base salary for each MR (sum of Quantity_Sold * Rs 10).\n2. Identified MRs who sold Hormone drugs, and calculated a 30% bonus on Hormone sales (also at Rs 10 per unit).\n3. Added bonus to each eligible MR's salary.\n4. Determined the MR with the highest total salary (including bonus), which is MR068 at Rs 8,530."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:33:32,718 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:33:32,742 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:33:32,742 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:33:33,277 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:33:33,278 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:33:33,279 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:33:33,279 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:33:33,279 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:33:33,279 - excel_agent.__main__ - INFO - <module>:106 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:33:33,280 - excel_agent.__main__ - INFO - <module>:107 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:33:33,528 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 21:33:33,589 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:33:33,591 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:33:33,592 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 21:33:33,592 - excel_agent.__main__ - INFO - <module>:109 - Successfully loaded 3 dataframes
+2025-08-03 21:33:33,592 - excel_agent.__main__ - INFO - <module>:110 - Starting agent execution
+2025-08-03 21:33:33,593 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:34:05,971 - excel_agent.__main__ - INFO - run_agent:91 - User query received: which MR has the highest salary , and also state his salary , including bonuses 
+2025-08-03 21:34:05,972 - excel_agent.__main__ - INFO - run_agent:97 - Running agent with user prompt
+2025-08-03 21:34:11,336 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:34:11,336 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:34:11,339 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 25 characters
+2025-08-03 21:34:13,649 - excel_agent.__main__ - INFO - run_agent:99 - Agent execution completed
+2025-08-03 21:34:13,649 - excel_agent.__main__ - INFO - run_agent:100 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "MR068 has the highest salary, earning Rs 8530 (including bonuses).",
+      "reasoning": "The total salary for each MR was calculated by summing the quantity of drugs sold (base salary: Rs 10 per drug). A 30% salary bonus was applied to all MRs who sold 'Hormone' drugs. The MR with the maximum total (including the bonus) was then determined.",
+      "steps_taken": "1. Summed 'Quantity_Sold' for each MR to determine total sales.\n2. Calculated base salary as Rs 10 per drug sold.\n3. Identified MRs who sold any 'Hormone' drug and applied a 30% bonus.\n4. Compared all salaries (with applicable bonuses) to find the MR with the highest total."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:34:40,317 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:34:40,344 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:34:40,345 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:34:40,866 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:34:40,866 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:34:40,868 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:34:40,868 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:34:40,868 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:34:40,869 - excel_agent.__main__ - INFO - <module>:106 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:34:40,869 - excel_agent.__main__ - INFO - <module>:107 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:34:41,108 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 21:34:41,161 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:34:41,162 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:34:41,164 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 21:34:41,164 - excel_agent.__main__ - INFO - <module>:109 - Successfully loaded 3 dataframes
+2025-08-03 21:34:41,164 - excel_agent.__main__ - INFO - <module>:110 - Starting agent execution
+2025-08-03 21:34:41,164 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:35:41,532 - excel_agent.__main__ - INFO - run_agent:91 - User query received: which MR has the highest salary , including bonuses , also tell his salary 
+2025-08-03 21:35:41,533 - excel_agent.__main__ - INFO - run_agent:97 - Running agent with user prompt
+2025-08-03 21:35:47,027 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:35:47,028 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base salary
+mr_sales = df.groupby('MR_ID')['Quantity_Sold'].sum().reset_index()
+mr_sales['Base_Salary'] = mr_sales['Quantity_Sold'] * 10
+
+# Find MRs who have sold 'Hormone' drugs
+hormone_mrs = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique()
+mrs_with_bonus = mr_sales[mr_sales['MR_ID'].isin(hormone_mrs)].copy()
+
+# Apply 30% bonus to eligible MRs
+mrs_with_bonus['Total_Salary'] = mrs_with_bonus['Base_Salary'] * 1.3
+mr_sales['Total_Salary'] = mr_sales.apply(lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in hormone_mrs else row['Base_Salary'], axis=1)
+
+# Find MR with highest total salary
+highest_salary_mr = mr_sales.loc[mr_sales['Total_Salary'].idxmax()][['MR_ID', 'Total_Salary']]
+result = highest_salary_mr
+2025-08-03 21:35:47,028 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:35:47,031 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'hormone_mrs' is not defined
+2025-08-03 21:35:50,355 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:35:50,355 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate total quantity sold and base salary per MR
+mr_salary = df.groupby('MR_ID')['Quantity_Sold'].sum().reset_index()
+mr_salary['Base_Salary'] = mr_salary['Quantity_Sold'] * 10
+
+# Find MRs who have sold 'Hormone' drugs
+hormone_mrs = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique()
+
+# Apply 30% bonus to eligible MRs
+mr_salary['Total_Salary'] = mr_salary.apply(
+    lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in hormone_mrs else row['Base_Salary'], axis=1
+)
+
+# Find MR with the highest salary (including bonuses)
+highest_salary_mr = mr_salary.loc[mr_salary['Total_Salary'].idxmax(), ['MR_ID', 'Total_Salary']]
+result = highest_salary_mr
+2025-08-03 21:35:50,356 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:35:50,357 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'hormone_mrs' is not defined
+2025-08-03 21:35:52,847 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:35:52,847 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# 1. Calculate total quantity sold by each MR (base salary calculation)
+mr_salary = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+mr_salary['Base_Salary'] = mr_salary['Quantity_Sold'] * 10
+
+# 2. Identify MRs who have sold any hormone drugs
+hormone_mrs = set(df.loc[df['Drug_Type'] == 'Hormone', 'MR_ID'])
+
+# 3. Apply the 30% bonus if applicable
+mr_salary['Total_Salary'] = mr_salary.apply(
+    lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in hormone_mrs else row['Base_Salary'], axis=1
+)
+
+# 4. Get MR with the highest total salary
+highest_salary = mr_salary.loc[mr_salary['Total_Salary'].idxmax(), ['MR_ID', 'Total_Salary']]
+result = highest_salary
+2025-08-03 21:35:52,847 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:35:52,849 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'hormone_mrs' is not defined
+2025-08-03 21:35:55,297 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:35:55,297 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate total quantity sold by each MR
+mr_summary = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+mr_summary['Base_Salary'] = mr_summary['Quantity_Sold'] * 10
+
+# Find MRs who have sold Hormone drugs
+drug_type_hormone = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique()
+
+# Calculate total salary (with 30% bonus for hormone sellers)
+def compute_total_salary(row):
+    if row['MR_ID'] in drug_type_hormone:
+        return row['Base_Salary'] * 1.3
+    return row['Base_Salary']
+mr_summary['Total_Salary'] = mr_summary.apply(compute_total_salary, axis=1)
+
+# Find MR with highest salary
+result = mr_summary.loc[mr_summary['Total_Salary'].idxmax(), ['MR_ID', 'Total_Salary']]
+
+2025-08-03 21:35:55,298 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:35:55,300 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'drug_type_hormone' is not defined
+2025-08-03 21:35:58,370 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:35:58,370 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Re-attempting the solution more explicitly in one cell to ensure variable definition and use are correct.
+
+# Step 1: Calculate the quantity sold by each MR and their base salary
+mr_salary = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+mr_salary['Base_Salary'] = mr_salary['Quantity_Sold'] * 10
+
+# Step 2: Find all MR_IDs that have sold any 'Hormone' drug type
+hormone_mrs = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique().tolist()
+
+# Step 3: Calculate salary including possible 30% bonus
+mr_salary['Total_Salary'] = mr_salary.apply(
+    lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in hormone_mrs else row['Base_Salary'],
+    axis=1
+)
+
+# Step 4: Get the MR_ID with the highest total salary and that salary
+result = mr_salary.loc[mr_salary['Total_Salary'].idxmax(), ['MR_ID', 'Total_Salary']]
+
+2025-08-03 21:35:58,370 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:35:58,372 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'hormone_mrs' is not defined
+2025-08-03 21:36:01,119 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:36:01,121 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# All logic in one code cell for debugging, defining everything together.
+
+# Calculate the quantity sold and base salary for each MR
+mr_salary = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+mrs_with_hormone = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique().tolist()
+mr_salary['Base_Salary'] = mr_salary['Quantity_Sold'] * 10
+# Calculate total salary including bonus if MR sold Hormone drugs
+mr_salary['Total_Salary'] = mr_salary.apply(
+    lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in mrs_with_hormone else row['Base_Salary'], axis=1)
+# Find MR with the highest salary (Total_Salary)
+highest_salary_row = mr_salary.loc[mr_salary['Total_Salary'].idxmax()][['MR_ID', 'Total_Salary']]
+result = highest_salary_row
+2025-08-03 21:36:01,121 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:36:01,123 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'mrs_with_hormone' is not defined
+2025-08-03 21:36:04,628 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:36:04,628 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Combine and simplify everything into one cell to prevent scope/name issues
+# Step 1: Calculate total quantity sold and base salary for each MR
+mr_salary = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+mr_salary['Base_Salary'] = mr_salary['Quantity_Sold'] * 10
+
+# Step 2: Identify MRs who sold Hormone drugs
+hormone_mrs = set(df.loc[df['Drug_Type'] == 'Hormone', 'MR_ID'])
+
+# Step 3: Compute total salary including 30% bonus if eligible
+bonus_multiplier = 1.3
+mr_salary['Total_Salary'] = mr_salary.apply(
+    lambda row: row['Base_Salary'] * bonus_multiplier if row['MR_ID'] in hormone_mrs else row['Base_Salary'], axis=1)
+
+# Step 4: Get MR with the highest total salary
+result = mr_salary.loc[mr_salary['Total_Salary'].idxmax(), ['MR_ID', 'Total_Salary']]
+
+2025-08-03 21:36:04,629 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:36:04,631 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'hormone_mrs' is not defined
+2025-08-03 21:36:09,136 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:36:09,137 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Approach: Get MR who sold Hormone (for bonus), calculate base and total salary, then find max.
+
+# Calculate total quantity sold by each MR
+mr_totals = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+# Base salary calculation
+mr_totals['Base_Salary'] = mr_totals['Quantity_Sold'] * 10
+# Identify if the MR_ID has sold any hormone drug for bonus eligibility, define inside the same cell
+bonus_eligible = set(df[df['Drug_Type'] == 'Hormone'].MR_ID)
+# Calculate total salary
+mr_totals['Total_Salary'] = mr_totals.apply(lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in bonus_eligible else row['Base_Salary'], axis=1)
+# Find MR with highest salary
+result = mr_totals[['MR_ID', 'Total_Salary']].sort_values('Total_Salary', ascending=False).iloc[0]
+2025-08-03 21:36:09,137 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:36:09,139 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'bonus_eligible' is not defined
+2025-08-03 21:36:13,258 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:36:13,259 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# All logic strictly in one cell to avoid variable name issues and guarantee execution context
+mr_salary = df.groupby('MR_ID', as_index=False)['Quantity_Sold'].sum()
+mr_salary['Base_Salary'] = mr_salary['Quantity_Sold'] * 10
+hormone_set = set(df[df['Drug_Type'] == 'Hormone']['MR_ID'])
+mr_salary['Total_Salary'] = mr_salary.apply(lambda row: row['Base_Salary'] * 1.3 if row['MR_ID'] in hormone_set else row['Base_Salary'], axis=1)
+result = mr_salary.sort_values('Total_Salary', ascending=False).iloc[0][['MR_ID', 'Total_Salary']]
+
+2025-08-03 21:36:13,260 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:36:13,261 - excel_agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'hormone_set' is not defined
+2025-08-03 21:36:19,673 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:36:19,694 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:36:19,695 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:36:20,199 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:36:20,200 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:36:20,201 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:36:20,201 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:36:20,201 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:36:20,201 - excel_agent.__main__ - INFO - <module>:106 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:36:20,201 - excel_agent.__main__ - INFO - <module>:107 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:36:20,432 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 21:36:20,486 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:36:20,488 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:36:20,489 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 21:36:20,489 - excel_agent.__main__ - INFO - <module>:109 - Successfully loaded 3 dataframes
+2025-08-03 21:36:20,489 - excel_agent.__main__ - INFO - <module>:110 - Starting agent execution
+2025-08-03 21:36:20,490 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:37:38,176 - excel_agent.__main__ - INFO - run_agent:91 - User query received: which MR has earned the maximum , including bonuses also can you tell what is his final payout
+2025-08-03 21:37:38,176 - excel_agent.__main__ - INFO - run_agent:97 - Running agent with user prompt
+2025-08-03 21:37:42,662 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:37:42,662 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base salary (10 Rs per unit sold)
+df['base_salary'] = df['Quantity_Sold'] * 10
+
+# Calculate bonus (30% extra if Drug_Type is 'Hormone')
+df['bonus'] = df.apply(lambda row: row['base_salary'] * 0.3 if row['Drug_Type'] == 'Hormone' else 0, axis=1)
+
+# Total payout
+df['final_payout'] = df['base_salary'] + df['bonus']
+
+# Find MR with maximum payout
+max_earner = df.loc[df['final_payout'].idxmax()]
+
+# Prepare result
+result = {'MR_ID': max_earner['MR_ID'], 'final_payout': max_earner['final_payout']}
+2025-08-03 21:37:42,663 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:37:42,664 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 54 characters
+2025-08-03 21:37:50,550 - excel_agent.__main__ - INFO - run_agent:99 - Agent execution completed
+2025-08-03 21:37:50,551 - excel_agent.__main__ - INFO - run_agent:100 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "The MR who has earned the maximum (including bonuses) is MR067, with a final payout of Rs 5018.0.",
+      "reasoning": "Each MR's base salary is calculated as Rs 10 per quantity sold. An MR selling a 'Hormone' drug type receives a 30% bonus on their base salary. By calculating total payouts (base salary + applicable bonus) for each MR, the highest earning MR is identified.",
+      "steps_taken": "1. Computed base salary for each MR as Quantity_Sold * 10.\n2. Added a 30% bonus to those who sold 'Hormone' drug type.\n3. Calculated the final payout for each MR.\n4. Identified the MR with the highest payout and reported the result."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 21:48:50,048 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 21:48:50,071 - excel_agent.__main__ - INFO - <module>:26 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 21:48:50,071 - excel_agent.__main__ - INFO - <module>:27 - Azure OpenAI client initialization starting
+2025-08-03 21:48:50,584 - excel_agent.__main__ - INFO - <module>:37 - Azure OpenAI client configured successfully
+2025-08-03 21:48:50,584 - excel_agent.__main__ - INFO - load_config_yaml:50 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 21:48:50,585 - excel_agent.__main__ - INFO - load_config_yaml:54 - Configuration loaded successfully
+2025-08-03 21:48:50,586 - excel_agent.__main__ - INFO - <module>:65 - Initializing main agent
+2025-08-03 21:48:50,586 - excel_agent.__main__ - INFO - <module>:73 - Main agent initialized successfully
+2025-08-03 21:48:50,587 - excel_agent.__main__ - INFO - <module>:106 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 21:48:50,587 - excel_agent.__main__ - INFO - <module>:107 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 21:48:50,825 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 21:48:50,882 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 21:48:50,883 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 21:48:50,885 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 21:48:50,885 - excel_agent.__main__ - INFO - <module>:109 - Successfully loaded 3 dataframes
+2025-08-03 21:48:50,885 - excel_agent.__main__ - INFO - <module>:110 - Starting agent execution
+2025-08-03 21:48:50,885 - excel_agent.__main__ - INFO - run_agent:80 - Starting agent execution
+2025-08-03 21:49:05,448 - excel_agent.__main__ - INFO - run_agent:91 - User query received: which MR has the highest take home salary 
+2025-08-03 21:49:05,449 - excel_agent.__main__ - INFO - run_agent:97 - Running agent with user prompt
+2025-08-03 21:49:11,852 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 21:49:11,853 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Apply the base salary calculation: base = Quantity_Sold * 10
+# Apply 30% extra if Drug_Type is 'Hormone'
+def calculate_salary(row):
+    base_salary = row['Quantity_Sold'] * 10
+    if row['Drug_Type'] == 'Hormone':
+        base_salary *= 1.3  # 30% extra
+    return base_salary
+
+# Apply the calculation to each row
+salary_series = df.apply(calculate_salary, axis=1)
+df['take_home_salary'] = salary_series
+
+# Find the MR with highest take home salary
+highest_salary_mr = df.loc[df['take_home_salary'].idxmax()]
+result = highest_salary_mr[['MR_ID', 'take_home_salary']]
+2025-08-03 21:49:11,853 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 21:49:11,855 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 76 characters
+2025-08-03 21:49:14,844 - excel_agent.__main__ - INFO - run_agent:99 - Agent execution completed
+2025-08-03 21:49:14,845 - excel_agent.__main__ - INFO - run_agent:100 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "MR with the highest take-home salary is MR067, with a take-home salary of Rs 5018.0.",
+      "reasoning": "The take-home salary is calculated by multiplying the quantity sold by Rs 10 for each MR, with a 30% increment if the drug type is 'Hormone'. After computing the salary for all MRs, the MR with the maximum salary is identified.",
+      "steps_taken": "1. Calculated base salary for each MR: Quantity_Sold * 10.\n2. Applied 30% extra to the base salary if the Drug_Type is 'Hormone'.\n3. Created a new column 'take_home_salary' in the DataFrame.\n4. Identified the MR with the highest value in 'take_home_salary'."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-03 22:21:15,634 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-03 22:21:15,658 - excel_agent.__main__ - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-03 22:21:15,658 - excel_agent.__main__ - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-03 22:21:16,169 - excel_agent.__main__ - INFO - <module>:39 - Azure OpenAI client configured successfully
+2025-08-03 22:21:16,170 - excel_agent.__main__ - INFO - load_config_yaml:52 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-03 22:21:16,171 - excel_agent.__main__ - INFO - load_config_yaml:56 - Configuration loaded successfully
+2025-08-03 22:21:16,171 - excel_agent.__main__ - INFO - <module>:67 - Initializing main agent
+2025-08-03 22:21:16,171 - excel_agent.__main__ - INFO - <module>:75 - Main agent initialized successfully
+2025-08-03 22:21:16,172 - excel_agent.__main__ - INFO - <module>:108 - EXCEL AGENT APPLICATION STARTING
+2025-08-03 22:21:16,172 - excel_agent.__main__ - INFO - <module>:109 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-03 22:21:16,415 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-03 22:21:16,470 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-03 22:21:16,471 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-03 22:21:16,473 - excel_agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-03 22:21:16,473 - excel_agent.__main__ - INFO - <module>:111 - Successfully loaded 3 dataframes
+2025-08-03 22:21:16,473 - excel_agent.__main__ - INFO - <module>:112 - Starting agent execution
+2025-08-03 22:21:16,473 - excel_agent.__main__ - INFO - run_agent:82 - Starting agent execution
+2025-08-03 22:21:25,790 - excel_agent.__main__ - INFO - run_agent:93 - User query received: how many rows are there ?
+2025-08-03 22:21:25,791 - excel_agent.__main__ - INFO - run_agent:99 - Running agent with user prompt
+2025-08-03 22:21:29,152 - excel_agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-03 22:21:29,153 - excel_agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df.shape[0]
+2025-08-03 22:21:29,153 - excel_agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-03 22:21:29,153 - excel_agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 2 characters
+2025-08-03 22:21:30,656 - excel_agent.__main__ - INFO - run_agent:101 - Agent execution completed
+2025-08-03 22:21:30,656 - excel_agent.__main__ - INFO - run_agent:102 - Agent result: RunResult:
+- Last agent: Agent(name="main_agent", ...)
+- Final output (FinalResponse):
+    {
+      "final_result": "There are 18 rows in the DataFrame.",
+      "reasoning": "The number of rows in a pandas DataFrame is given by the first element of the shape attribute. Using df.shape[0] returns the total count of rows.",
+      "steps_taken": "Used df.shape[0] to find and return the row count in the DataFrame."
+    }
+- 3 new item(s)
+- 2 raw response(s)
+- 0 input guardrail result(s)
+- 0 output guardrail result(s)
+(See `RunResult` for more details)
+2025-08-04 00:30:54,204 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:31:36,070 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:31:51,613 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:32:08,579 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:32:32,411 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:33:02,036 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:33:03,677 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:33:03,677 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:33:03,677 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:33:03,677 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:33:03,680 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:33:03,680 - excel_agent.src.agent.agent - INFO - <module>:62 - Initializing main agent
+2025-08-04 00:33:03,680 - excel_agent.src.agent.agent - INFO - <module>:70 - Main agent initialized successfully
+2025-08-04 00:33:03,680 - excel_agent.src.agent.agent - INFO - <module>:103 - EXCEL AGENT APPLICATION STARTING
+2025-08-04 00:33:03,680 - excel_agent.src.agent.agent - INFO - <module>:104 - Loading dataframes from: C:\Users\HGF1KOR\Documents\EXCEL\excel\data\medical_representative_sales_data.xlsx
+2025-08-04 00:33:03,969 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes:70 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 00:33:03,987 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 00:33:03,988 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 00:33:03,990 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes:76 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 00:33:03,991 - excel_agent.src.agent.agent - INFO - <module>:106 - Successfully loaded 3 dataframes
+2025-08-04 00:33:03,991 - excel_agent.src.agent.agent - INFO - <module>:107 - Starting agent execution
+2025-08-04 00:33:03,991 - excel_agent.src.agent.agent - INFO - run_agent:77 - Starting agent execution
+2025-08-04 00:33:19,650 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:33:21,216 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:33:21,217 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:33:21,217 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:33:21,218 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:33:21,219 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:33:21,219 - excel_agent.src.agent.agent - INFO - <module>:62 - Initializing main agent
+2025-08-04 00:33:21,219 - excel_agent.src.agent.agent - INFO - <module>:70 - Main agent initialized successfully
+2025-08-04 00:33:50,765 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:33:52,361 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:33:52,362 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:33:52,362 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:33:52,362 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:33:52,363 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:33:52,363 - excel_agent.src.agent.agent - INFO - <module>:62 - Initializing main agent
+2025-08-04 00:33:52,364 - excel_agent.src.agent.agent - INFO - <module>:70 - Main agent initialized successfully
+2025-08-04 00:33:52,364 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:33:52,365 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:34:05,339 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:34:06,902 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:34:06,903 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:34:06,903 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:34:06,903 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:34:06,904 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:34:06,905 - excel_agent.src.agent.agent - INFO - <module>:62 - Initializing main agent
+2025-08-04 00:34:06,905 - excel_agent.src.agent.agent - INFO - <module>:70 - Main agent initialized successfully
+2025-08-04 00:34:06,906 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:34:06,907 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:34:58,156 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:34:59,700 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:34:59,701 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:34:59,701 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:34:59,701 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:34:59,702 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:34:59,703 - excel_agent.src.agent.agent - INFO - <module>:62 - Initializing main agent
+2025-08-04 00:34:59,703 - excel_agent.src.agent.agent - INFO - <module>:70 - Main agent initialized successfully
+2025-08-04 00:34:59,704 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:34:59,705 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:37:01,785 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:37:03,399 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:37:03,399 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:37:03,399 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:37:03,399 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:37:03,400 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:37:03,401 - excel_agent.src.agent.agent - INFO - <module>:62 - Initializing main agent
+2025-08-04 00:37:03,401 - excel_agent.src.agent.agent - INFO - <module>:70 - Main agent initialized successfully
+2025-08-04 00:37:03,402 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:37:03,402 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:37:42,591 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:37:44,157 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:37:44,157 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:37:44,157 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:37:44,158 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:37:44,159 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:38:59,382 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:39:00,937 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:39:00,937 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:39:00,938 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:39:00,939 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:39:00,940 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:39:12,625 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:39:14,131 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:39:14,131 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:39:14,131 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:39:14,131 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:39:14,132 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:39:28,165 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:39:29,649 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:39:29,649 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:39:29,649 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:39:29,651 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:39:29,652 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:41:35,006 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:41:36,517 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:41:36,517 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:41:36,517 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:41:36,518 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:41:36,520 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:42:12,057 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:42:13,673 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:42:13,673 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:42:13,673 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:42:13,674 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:42:13,675 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:42:51,507 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 00:42:51,527 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 00:42:51,528 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 00:42:51,530 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 00:43:45,220 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:43:46,724 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:43:46,724 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:43:46,724 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:43:46,725 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:43:46,726 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:46:43,422 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 00:46:43,441 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 00:46:43,442 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 00:46:43,444 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 00:49:55,762 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:49:57,345 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:49:57,345 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:49:57,345 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:49:57,345 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:49:57,346 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:50:11,147 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 00:50:11,167 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 00:50:11,168 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 00:50:11,170 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 00:52:38,331 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:52:39,872 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:52:39,873 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:52:39,873 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:52:39,873 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:52:39,874 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:53:19,912 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:53:21,546 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:53:21,547 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:53:21,547 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:53:21,548 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:53:21,549 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 00:54:10,566 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 00:54:12,126 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 00:54:12,126 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 00:54:12,126 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 00:54:12,127 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 00:54:12,128 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:01:05,413 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:01:06,969 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:01:06,969 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:01:06,969 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:01:06,970 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:01:06,971 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:02:56,421 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:02:57,990 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:02:57,990 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:02:57,990 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:02:57,990 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:02:57,992 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:03:46,929 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:03:48,516 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:03:48,516 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:03:48,516 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:03:48,516 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:03:48,518 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:04:14,114 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:04:14,135 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:04:14,136 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:04:14,138 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:04:18,551 - excel_agent.src.agent.excel_agent - INFO - __init__:28 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:05:02,097 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:05:03,633 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:05:03,634 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:05:03,634 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:05:03,634 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:05:03,635 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:07:43,369 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:07:45,013 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:07:45,013 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:07:45,013 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:07:45,014 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:07:45,016 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:08:14,323 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:08:15,826 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:08:15,827 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:08:15,827 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:08:15,827 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:08:15,828 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:08:23,200 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:08:23,219 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:08:23,221 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:08:23,222 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:08:26,721 - excel_agent.src.agent.excel_agent - INFO - __init__:29 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:09:59,019 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:10:00,523 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:10:00,523 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:10:00,523 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:10:00,524 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:10:00,525 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:10:12,605 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:10:14,141 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:10:14,142 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:10:14,142 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:10:14,143 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:10:14,144 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:10:24,721 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:10:24,741 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:10:24,743 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:10:24,744 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:10:27,894 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:10:58,404 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:11:10,040 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:11:17,884 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:11:19,406 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:11:19,407 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:11:19,407 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:11:19,408 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:11:19,409 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:11:26,376 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:11:26,395 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:11:26,396 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:11:26,399 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:11:29,310 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:11:50,206 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:11:51,734 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:11:51,734 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:11:51,734 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:11:51,735 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:11:51,736 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:12:05,087 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:12:05,106 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:12:05,107 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:12:05,110 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:12:08,070 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:12:14,902 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-04 01:12:14,903 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+num_zones = df['Zone'].nunique()
+result = num_zones
+2025-08-04 01:12:14,903 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:12:14,904 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 1 characters
+2025-08-04 01:12:47,927 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:12:49,420 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:12:49,421 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:12:49,421 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:12:49,422 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:12:49,423 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:12:59,762 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:12:59,782 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:12:59,783 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:12:59,785 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:13:02,688 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:13:07,878 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-04 01:13:07,878 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df['Zone'].nunique()
+2025-08-04 01:13:07,879 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:13:07,879 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 1 characters
+2025-08-04 01:17:15,029 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:17:16,598 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:17:16,598 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:17:16,598 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:17:16,599 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:17:16,600 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:17:29,368 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:17:29,388 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:17:29,389 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:17:29,390 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:17:33,988 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:17:49,779 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-04 01:17:49,779 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df['Zone'].nunique()
+2025-08-04 01:17:49,779 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:17:49,779 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 1 characters
+2025-08-04 01:18:13,619 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:18:13,635 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:18:13,636 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:18:13,638 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:18:19,616 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:20:21,653 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:20:23,166 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:20:23,167 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:20:23,167 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:20:23,168 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:20:23,169 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:21:32,647 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:21:34,180 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:21:34,181 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:21:34,181 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:21:34,182 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:21:34,182 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:21:57,914 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:21:59,437 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:21:59,438 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:21:59,438 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:21:59,439 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:21:59,440 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:23:23,776 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:23:23,794 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:23:23,795 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:23:23,797 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:23:37,238 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:23:51,348 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-04 01:23:51,348 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df['Zone'].nunique()
+2025-08-04 01:23:51,348 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:23:51,349 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 1 characters
+2025-08-04 01:25:33,781 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:25:35,498 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:25:35,498 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:25:35,498 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:25:35,499 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:25:35,500 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:25:51,825 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:25:53,399 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:25:53,399 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:25:53,399 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:25:53,400 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:25:53,401 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:26:09,744 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:26:11,280 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:26:11,280 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:26:11,281 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:26:11,281 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:26:11,282 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:26:24,175 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:26:25,701 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:26:25,701 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:26:25,701 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:26:25,702 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:26:25,703 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:26:49,134 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:26:50,863 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:26:50,864 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:26:50,864 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:26:50,864 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:26:50,865 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:27:03,586 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:27:05,122 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:27:05,122 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:27:05,123 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:27:05,124 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:27:05,125 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:27:43,547 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:27:45,128 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:27:45,128 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:27:45,128 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:27:45,129 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:27:45,130 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:28:39,184 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:28:40,720 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:28:40,721 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:28:40,721 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:28:40,722 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:28:40,723 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:30:33,722 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:30:35,304 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:30:35,304 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:30:35,304 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:30:35,305 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:30:35,306 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:30:51,360 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:30:52,894 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:30:52,894 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:30:52,894 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:30:52,895 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:30:52,897 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:31:04,554 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:31:06,110 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:31:06,110 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:31:06,110 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:31:06,111 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:31:06,112 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:31:40,005 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:31:41,535 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:31:41,536 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:31:41,536 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:31:41,537 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:31:41,538 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:31:56,699 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:31:58,354 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:31:58,355 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:31:58,355 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:31:58,356 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:31:58,357 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:32:48,474 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:32:48,493 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:32:48,495 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:32:48,496 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:32:58,953 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:33:00,492 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:33:00,493 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:33:00,493 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:33:00,494 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:33:00,495 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:33:13,621 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:33:15,257 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:33:15,257 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:33:15,257 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:33:15,257 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:33:15,259 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:33:30,546 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:33:32,097 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:33:32,097 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:33:32,097 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:33:32,099 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:33:32,099 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:34:29,066 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:34:29,084 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:34:29,085 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:34:29,087 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:34:33,952 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:34:50,228 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-04 01:34:50,228 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df['Zone'].nunique()
+2025-08-04 01:34:50,228 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:34:50,229 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 1 characters
+2025-08-04 01:35:24,169 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (500, 6)
+2025-08-04 01:35:24,170 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base salary
+mr_sales = df.groupby(['MR_ID', 'Drug_Type'])['Quantity_Sold'].sum().reset_index()
+mr_sales['Base_Salary'] = mr_sales['Quantity_Sold'] * 10
+# Apply 30% extra for 'Hormone' drug type
+mr_sales['Take_Home_Pay'] = mr_sales['Base_Salary']
+mr_sales.loc[mr_sales['Drug_Type'] == 'Hormone', 'Take_Home_Pay'] = mr_sales['Base_Salary'] * 1.3
+# Find MR with highest take home pay
+highest_paid = mr_sales.sort_values('Take_Home_Pay', ascending=False).iloc[0][['MR_ID', 'Take_Home_Pay']]
+result = highest_paid
+2025-08-04 01:35:24,170 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:35:24,174 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 70 characters
+2025-08-04 01:40:39,076 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:40:40,619 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:40:40,619 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:40:40,620 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:40:40,621 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:40:40,622 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:42:50,815 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:42:52,312 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:42:52,312 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:42:52,312 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:42:52,314 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:42:52,315 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:43:01,597 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:43:03,163 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:43:03,163 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:43:03,163 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:43:03,164 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:43:03,165 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:43:12,664 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:43:14,201 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:43:14,202 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:43:14,202 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:43:14,202 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:43:14,204 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:43:36,406 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:43:38,089 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:43:38,090 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:43:38,090 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:43:38,090 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:43:38,092 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:44:21,748 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:44:23,266 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:44:23,267 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:44:23,267 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:44:23,267 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:44:23,269 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:45:10,877 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 01:45:10,900 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 01:45:10,902 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 01:45:10,904 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 01:45:22,089 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 01:45:37,101 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 01:45:37,101 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = len(df)
+2025-08-04 01:45:37,101 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:45:37,101 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 2 characters
+2025-08-04 01:45:56,913 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 01:45:56,913 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base salary (Rs 10 per Quantity_Sold) for each MR
+payout_df = df.groupby(['MR_ID', 'Drug_Type'])['Quantity_Sold'].sum().reset_index()
+payout_df['Base_Salary'] = payout_df['Quantity_Sold'] * 10
+# Add 30% extra if Drug_Type is Hormone
+payout_df['Payout'] = payout_df.apply(lambda x: x['Base_Salary']*1.3 if x['Drug_Type']=="Hormone" else x['Base_Salary'], axis=1)
+# Get highest payout MR
+max_payout_row = payout_df.loc[payout_df['Payout'].idxmax()]
+result = max_payout_row[['MR_ID', 'Payout']].to_dict()
+2025-08-04 01:45:56,913 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 01:45:56,916 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 36 characters
+2025-08-04 01:47:09,938 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:47:11,486 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:47:11,486 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:47:11,487 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:47:11,487 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:47:11,488 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:47:20,697 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:47:22,357 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:47:22,358 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:47:22,358 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:47:22,359 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:47:22,360 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:47:37,104 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:47:38,690 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:47:38,690 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:47:38,690 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:47:38,691 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:47:38,692 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:48:44,626 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:48:46,238 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:48:46,238 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:48:46,238 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:48:46,239 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:48:46,240 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:48:55,147 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:48:56,660 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:48:56,660 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:48:56,661 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:48:56,662 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:48:56,663 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:50:35,344 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:50:36,936 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:50:36,936 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:50:36,937 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:50:36,937 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:50:36,939 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:51:14,818 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:51:16,559 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:51:16,559 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:51:16,559 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:51:16,560 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:51:16,561 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:52:57,586 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:52:59,163 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:52:59,164 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:52:59,164 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:52:59,165 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:52:59,166 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:53:14,609 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:53:16,251 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:53:16,252 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:53:16,252 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:53:16,253 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:53:16,254 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:55:56,184 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:55:57,733 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:55:57,734 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:55:57,734 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:55:57,734 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:55:57,735 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:56:05,154 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:56:06,730 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:56:06,730 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:56:06,730 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:56:06,731 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:56:06,732 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:56:13,608 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:56:15,144 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:56:15,145 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:56:15,145 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:56:15,145 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:56:15,147 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:56:33,702 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:56:35,227 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:56:35,228 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:56:35,228 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:56:35,229 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:56:35,230 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:56:48,566 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:56:50,148 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:56:50,148 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:56:50,149 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:56:50,149 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:56:50,150 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 01:57:43,394 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 01:57:44,934 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 01:57:44,934 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 01:57:44,934 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 01:57:44,936 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 01:57:44,937 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:03:00,649 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:03:02,179 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:03:02,179 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:03:02,179 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:03:02,179 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:03:02,180 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:03:33,283 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:03:34,853 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:03:34,853 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:03:34,853 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:03:34,854 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:03:34,856 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:03:51,636 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:03:53,169 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:03:53,170 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:03:53,170 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:03:53,171 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:03:53,172 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:04:04,911 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:04:06,497 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:04:06,498 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:04:06,498 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:04:06,499 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:04:06,500 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:04:30,828 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:04:32,398 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:04:32,398 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:04:32,399 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:04:32,399 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:04:32,400 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:04:43,580 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 02:04:43,599 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 02:04:43,599 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 02:04:43,601 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 02:04:47,768 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 02:05:08,320 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 02:05:08,320 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# First, calculate total drugs sold by each MR
+sales_by_mr = df.groupby('MR_ID')['Quantity_Sold'].sum()
+# Determine if MR has sold Hormone - and gets bonus
+has_hormone = df[df['Drug_Type'] == 'Hormone'].groupby('MR_ID').size()
+# Base salary: Rs 10 * total drugs sold
+base_salary = sales_by_mr * 10
+# Calculate bonus for those sold any "Hormone"
+take_home_pay = base_salary.copy()
+for mr_id in base_salary.index:
+    if mr_id in has_hormone:
+        take_home_pay[mr_id] *= 1.3  # 30% extra
+# Which MR_ID has the highest take home pay?
+highest_take_home = take_home_pay.idxmax()
+highest_pay = take_home_pay.max()
+result = {'MR_ID': highest_take_home, 'Take_Home_Pay': highest_pay}
+2025-08-04 02:05:08,321 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 02:05:08,322 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 51 characters
+2025-08-04 02:07:29,061 - excel_agent.src.agent.tool - INFO - write_into_df:61 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 02:07:29,061 - excel_agent.src.agent.tool - INFO - write_into_df:62 - Code to execute:
+df['nation'] = 'India'
+result = df
+2025-08-04 02:07:29,062 - excel_agent.src.agent.tool - INFO - write_into_df:67 - Starting code execution
+2025-08-04 02:07:29,062 - excel_agent.src.agent.tool - INFO - write_into_df:74 - Updated context DataFrame with shape: (18, 7)
+2025-08-04 02:09:26,869 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:09:28,597 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:09:28,598 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:09:28,598 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:09:28,598 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:09:28,600 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:09:56,749 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:09:58,267 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:09:58,268 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:09:58,268 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:09:58,269 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:09:58,270 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:10:06,360 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:10:07,904 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:10:07,905 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:10:07,905 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:10:07,905 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:10:07,907 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:13:36,436 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:13:38,007 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:13:38,008 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:13:38,008 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:13:38,008 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:13:38,009 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:15:58,452 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:15:59,983 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:15:59,983 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:15:59,984 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:15:59,984 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:15:59,985 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:16:14,451 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:16:15,993 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:16:15,993 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:16:15,994 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:16:15,994 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:16:15,996 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:17:01,356 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:17:02,890 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:17:02,890 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:17:02,890 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:17:02,891 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:17:02,892 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:17:22,815 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:17:24,317 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:17:24,318 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:17:24,318 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:17:24,318 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:17:24,320 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:17:48,784 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:17:50,300 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:17:50,301 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:17:50,301 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:17:50,301 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:17:50,302 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:18:49,312 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:18:50,901 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:18:50,901 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:18:50,901 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:18:50,902 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:18:50,903 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:19:19,143 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 02:19:19,162 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 02:19:19,163 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 02:19:19,165 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 02:19:26,793 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 02:20:08,168 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 02:20:08,169 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base salary per MR based on total Quantity_Sold
+base_salary = df.groupby('MR_ID')['Quantity_Sold'].sum() * 10
+
+# Identify MR_IDs who sold Hormone drug type
+hormone_mrs = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique()
+
+# Compute final salary (add 30% for those who sold Hormone drugs)
+salary = base_salary.copy()
+salary.loc[hormone_mrs] *= 1.3
+
+# Prepare output DataFrame and rank
+salary_df = salary.reset_index()
+salary_df.columns = ['MR_ID', 'Salary']
+salary_df['Salary'] = salary_df['Salary'].round(2)
+salary_df['Rank'] = salary_df['Salary'].rank(ascending=False, method='dense').astype(int)
+salary_df = salary_df.sort_values(by='Salary', ascending=False)
+result = salary_df[['MR_ID', 'Salary', 'Rank']]
+
+2025-08-04 02:20:08,169 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 02:20:08,179 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 383 characters
+2025-08-04 02:21:13,877 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 02:21:13,877 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Recompute salary for all MRs as per the given business logic
+base_salary = df.groupby('MR_ID')['Quantity_Sold'].sum() * 10
+hormone_mrs = df[df['Drug_Type'] == 'Hormone']['MR_ID'].unique()
+salary = base_salary.copy()
+salary.loc[hormone_mrs] *= 1.3
+salary_df = salary.reset_index()
+salary_df.columns = ['MR_ID', 'Salary']
+salary_df['Salary'] = salary_df['Salary'].round(2)
+salary_df = salary_df.sort_values(by='Salary', ascending=True)
+# Get the least earner(s)
+least_earner = salary_df[salary_df['Salary'] == salary_df['Salary'].min()]
+result = least_earner
+2025-08-04 02:21:13,878 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 02:21:13,883 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 33 characters
+2025-08-04 02:22:11,394 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 02:22:11,394 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Find all MRs who sold Hormone (eligible for 30% bonus)
+hormone_df = df[df['Drug_Type'] == 'Hormone'].groupby('MR_ID')['Quantity_Sold'].sum().reset_index()
+hormone_df['Bonus'] = hormone_df['Quantity_Sold'] * 10 * 0.3
+# Find MR who got the maximum bonus
+max_bonus = hormone_df['Bonus'].max()
+most_bonus = hormone_df[hormone_df['Bonus'] == max_bonus][['MR_ID', 'Bonus']]
+result = most_bonus
+2025-08-04 02:22:11,395 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 02:22:11,399 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 33 characters
+2025-08-04 02:23:14,660 - excel_agent.src.agent.tool - INFO - write_into_df:61 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 02:23:14,660 - excel_agent.src.agent.tool - INFO - write_into_df:62 - Code to execute:
+df['Country'] = 'India'
+result = df
+2025-08-04 02:23:14,661 - excel_agent.src.agent.tool - INFO - write_into_df:67 - Starting code execution
+2025-08-04 02:23:14,662 - excel_agent.src.agent.tool - INFO - write_into_df:74 - Updated context DataFrame with shape: (18, 7)
+2025-08-04 02:24:50,698 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:24:52,232 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:24:52,233 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:24:52,233 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:24:52,234 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:24:52,235 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:25:20,789 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:25:22,333 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:25:22,334 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:25:22,334 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:25:22,334 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:25:22,335 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:25:47,799 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:25:49,333 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:25:49,333 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:25:49,333 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:25:49,333 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:25:49,334 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:26:51,269 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 02:26:51,287 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 02:26:51,288 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 02:26:51,290 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 02:27:25,470 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 02:27:36,816 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:27:38,359 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:27:38,360 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:27:38,360 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:27:38,360 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:27:38,362 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:27:58,895 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:28:00,474 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:28:00,475 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:28:00,475 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:28:00,475 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:28:00,477 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:28:20,941 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:28:22,524 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:28:22,524 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:28:22,524 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:28:22,525 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:28:22,526 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:29:07,774 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:29:09,269 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:29:09,270 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:29:09,270 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:29:09,271 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:29:09,272 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:29:14,889 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 02:29:14,909 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 02:29:14,910 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 02:29:14,912 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 02:30:04,247 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 02:31:26,192 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:31:27,724 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:31:27,725 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:31:27,725 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:31:27,726 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:31:27,727 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:37:55,533 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:37:57,113 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:37:57,113 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:37:57,113 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:37:57,114 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:37:57,116 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:41:09,106 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:41:13,439 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:41:13,439 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:41:13,439 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:41:13,440 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:41:13,442 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 02:43:13,650 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 02:43:15,246 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 02:43:15,246 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 02:43:15,246 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 02:43:15,247 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 02:43:15,248 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 10:21:20,154 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 10:21:22,398 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 10:21:22,398 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 10:21:22,399 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 10:21:22,400 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 10:21:22,401 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 10:23:51,290 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 10:23:51,310 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 10:23:51,311 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 10:23:51,313 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 10:23:58,257 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 10:24:12,453 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 10:24:12,453 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df['Zone'].nunique()
+2025-08-04 10:24:12,453 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 10:24:12,454 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 1 characters
+2025-08-04 10:24:48,215 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 10:24:48,215 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+df['Base_Salary'] = df['Quantity_Sold'] * 10
+hormone_bonus_mask = df['Drug_Type'].str.lower() == 'hormone'
+df['Total_Salary'] = df['Base_Salary']
+df.loc[hormone_bonus_mask, 'Total_Salary'] = df.loc[hormone_bonus_mask, 'Base_Salary'] * 1.3
+max_salary_row = df.loc[df['Total_Salary'].idxmax()]
+result = max_salary_row[['MR_ID', 'Total_Salary']]
+2025-08-04 10:24:48,216 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 10:24:48,219 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 66 characters
+2025-08-04 10:25:31,957 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 8)
+2025-08-04 10:25:31,957 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Group by MR_ID and Drug_Type to sum Quantity_Sold
+summary = df.groupby(['MR_ID', 'Drug_Type'])['Quantity_Sold'].sum().reset_index()
+# Calculate base salary for each MR
+summary['Base_Salary'] = summary['Quantity_Sold'] * 10
+# Give 30% extra if any Hormone drug was sold (per MR)
+summary['Bonus'] = 0
+summary.loc[summary['Drug_Type'].str.lower() == 'hormone', 'Bonus'] = summary.loc[summary['Drug_Type'].str.lower() == 'hormone', 'Base_Salary'] * 0.3
+# Get total salary for each drug type sold per MR
+summary['Total_Salary'] = summary['Base_Salary'] + summary['Bonus']
+# Sum salaries for MRs who possibly sold multiple drug types
+final_summary = summary.groupby('MR_ID', as_index=False)['Total_Salary'].sum()
+# Find MR with max total salary
+max_salary_row = final_summary.loc[final_summary['Total_Salary'].idxmax()]
+result = max_salary_row
+2025-08-04 10:25:31,957 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 10:25:31,963 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 67 characters
+2025-08-04 11:58:00,676 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: C:\Users\HGF1KOR\Documents\EXCEL\excel\logs\excel_agent.log
+2025-08-04 11:58:02,291 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 11:58:02,291 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 11:58:02,291 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 11:58:02,292 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: C:\Users\HGF1KOR\Documents\EXCEL\excel\src\agent\agent_config.yaml
+2025-08-04 11:58:02,292 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 11:58:52,653 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 11:58:52,671 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 11:58:52,673 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 11:58:52,674 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 11:59:13,514 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 12:00:12,081 - excel_agent.src.agent.tool - INFO - write_into_df:61 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 12:00:12,081 - excel_agent.src.agent.tool - INFO - write_into_df:62 - Code to execute:
+df['country'] = 'India'
+result = df
+2025-08-04 12:00:12,081 - excel_agent.src.agent.tool - INFO - write_into_df:67 - Starting code execution
+2025-08-04 12:00:12,082 - excel_agent.src.agent.tool - INFO - write_into_df:74 - Updated context DataFrame with shape: (18, 7)
+2025-08-04 12:02:53,647 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 7)
+2025-08-04 12:02:53,648 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+df['base_salary'] = df['Quantity_Sold'] * 10
+# Calculate extra for hormone drug type
+extra_multiplier = 1.3
+df['payout'] = df.apply(lambda row: row['base_salary'] * extra_multiplier if row['Drug_Type'].lower() == 'hormone' else row['base_salary'], axis=1)
+highest_payout_mr = df.loc[df['payout'].idxmax(), 'MR_ID']
+result = highest_payout_mr
+2025-08-04 12:02:53,649 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 12:02:53,651 - excel_agent.src.agent.tool - ERROR - execute_df_code:43 - Code execution failed: name 'extra_multiplier' is not defined
+2025-08-04 12:02:56,196 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 8)
+2025-08-04 12:02:56,197 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base salary
+base_salary = df['Quantity_Sold'] * 10
+df['base_salary'] = base_salary
+# Assign 30% extra for Hormone drug type
+extra_mask = df['Drug_Type'].str.lower() == 'hormone'
+df['payout'] = df['base_salary']
+df.loc[extra_mask, 'payout'] = df.loc[extra_mask, 'base_salary'] * 1.3
+# Find MR with highest payout
+highest_payout_mr = df.loc[df['payout'].idxmax(), 'MR_ID']
+result = highest_payout_mr
+2025-08-04 12:02:56,197 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 12:02:56,198 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 5 characters
+2025-08-04 12:28:52,420 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: /Users/philip/Documents/CODE/Hack/data/logs/excel_agent.log
+2025-08-04 12:30:40,267 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: /Users/philip/Documents/CODE/Hack/data/logs/excel_agent.log
+2025-08-04 12:30:41,049 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 12:30:41,050 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 12:30:41,050 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 12:30:41,050 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: /Users/philip/Documents/CODE/Hack/data/src/agent/agent_config.yaml
+2025-08-04 12:30:41,051 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 12:36:24,896 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: /Users/philip/Documents/CODE/Hack/data/logs/excel_agent.log
+2025-08-04 12:36:25,455 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 12:36:25,455 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 12:36:25,455 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 12:36:25,456 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: /Users/philip/Documents/CODE/Hack/data/src/agent/agent_config.yaml
+2025-08-04 12:36:25,457 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 12:36:35,501 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: /Users/philip/Documents/CODE/Hack/data/logs/excel_agent.log
+2025-08-04 12:36:35,951 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 12:36:35,951 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 12:36:35,951 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 12:36:35,951 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: /Users/philip/Documents/CODE/Hack/data/src/agent/agent_config.yaml
+2025-08-04 12:36:35,952 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 12:36:50,343 - excel_agent.src.api.main - INFO - status:25 - Status endpoint called
+2025-08-04 12:36:59,227 - excel_agent.src.api.main - INFO - upload_excel:30 - Upload endpoint called with file: medical_representative_sales_data.xlsx
+2025-08-04 12:36:59,230 - excel_agent.src.api.main - ERROR - upload_excel:44 - Failed to process the file: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+2025-08-04 12:37:37,981 - excel_agent - INFO - setup_logging:45 - Logging initialized - Level: INFO, File: /Users/philip/Documents/CODE/Hack/data/logs/excel_agent.log
+2025-08-04 12:37:38,501 - excel_agent.src.agent.agent - INFO - <module>:28 - Azure endpoint configured: https://hgf1k-m9iilfyu-eastus2.cognitiveservices.azure.com/
+2025-08-04 12:37:38,501 - excel_agent.src.agent.agent - INFO - <module>:29 - Azure OpenAI client initialization starting
+2025-08-04 12:37:38,501 - excel_agent.src.agent.agent - INFO - <module>:43 - Azure OpenAI client configured successfully
+2025-08-04 12:37:38,501 - excel_agent.src.agent.agent - INFO - load_config_yaml:47 - Loading configuration from: /Users/philip/Documents/CODE/Hack/data/src/agent/agent_config.yaml
+2025-08-04 12:37:38,502 - excel_agent.src.agent.agent - INFO - load_config_yaml:51 - Configuration loaded successfully
+2025-08-04 12:37:41,232 - excel_agent.src.api.main - INFO - upload_excel:29 - Upload endpoint called with file: medical_representative_sales_data.xlsx
+2025-08-04 12:37:43,239 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 12:37:43,264 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 12:37:43,264 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 12:37:43,266 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 12:37:43,266 - excel_agent.src.api.main - INFO - upload_excel:40 - File processed successfully, 3 sheets loaded
+2025-08-04 12:37:49,803 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
+2025-08-04 12:37:55,114 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
+2025-08-04 12:37:56,221 - excel_agent.src.api.main - INFO - upload_excel:29 - Upload endpoint called with file: medical_representative_sales_data.xlsx
+2025-08-04 12:37:56,235 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:96 - Found 3 sheets: ['medical_representative_data', 'Rules', 'Sheet1']
+2025-08-04 12:37:56,261 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'medical_representative_data' with shape (500, 6)
+2025-08-04 12:37:56,262 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Rules' with shape (2, 1)
+2025-08-04 12:37:56,264 - excel_agent.src.agent.utils - INFO - load_all_sheets_as_dataframes_from_bytes:102 - Loaded sheet 'Sheet1' with shape (18, 6)
+2025-08-04 12:37:56,264 - excel_agent.src.api.main - INFO - upload_excel:40 - File processed successfully, 3 sheets loaded
+2025-08-04 12:37:56,288 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
+2025-08-04 12:37:57,887 - excel_agent.src.api.main - INFO - check_dataframes:48 - Check dataframes endpoint called
+2025-08-04 12:37:57,889 - excel_agent.src.api.main - INFO - check_dataframes:62 - Returning info for 3 sheets
+2025-08-04 12:37:57,961 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
+2025-08-04 12:38:01,739 - excel_agent.src.api.main - INFO - start_chat:92 - Start chat endpoint called
+2025-08-04 12:38:01,785 - excel_agent.src.agent.excel_agent - INFO - __init__:30 - ExcelAgent initialized with provided data and rules.
+2025-08-04 12:38:01,786 - excel_agent.src.api.main - INFO - start_chat:105 - Chat started successfully
+2025-08-04 12:38:01,824 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
+2025-08-04 12:38:09,009 - excel_agent.src.api.main - INFO - run_query:113 - Run query endpoint called with query: which MR has the highest sales
+2025-08-04 12:38:11,544 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 12:38:11,544 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+result = df.groupby('MR_ID')['Quantity_Sold'].sum().idxmax()
+2025-08-04 12:38:11,544 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 12:38:11,548 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 5 characters
+2025-08-04 12:38:13,429 - excel_agent.src.api.main - INFO - run_query:122 - Query executed successfully
+2025-08-04 12:38:13,462 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
+2025-08-04 12:38:47,496 - excel_agent.src.api.main - INFO - run_query:113 - Run query endpoint called with query: can you also tell me , hwo much he has earned , you also need to consider the binuses of all MR
+2025-08-04 12:38:51,898 - excel_agent.src.agent.tool - INFO - execute_df_code:22 - Executing code on DataFrame with shape (18, 6)
+2025-08-04 12:38:51,898 - excel_agent.src.agent.tool - INFO - execute_df_code:23 - Code to execute:
+# Calculate base earnings for each MR
+base_earnings = df.groupby('MR_ID')["Quantity_Sold"].sum() * 10
+
+# Identify MRs who sold 'Hormone' drugs for bonus
+hormone_mrs = df.loc[df['Drug_Type'] == 'Hormone', 'MR_ID'].unique()
+
+# Add 30% bonus for eligible MRs
+final_earnings = base_earnings.copy()
+final_earnings.loc[hormone_mrs] = final_earnings.loc[hormone_mrs] * 1.3
+
+result = final_earnings
+2025-08-04 12:38:51,898 - excel_agent.src.agent.tool - INFO - execute_df_code:28 - Starting code execution
+2025-08-04 12:38:51,902 - excel_agent.src.agent.tool - INFO - execute_df_code:33 - Code execution successful, result length: 249 characters
+2025-08-04 12:38:55,999 - excel_agent.src.api.main - INFO - run_query:122 - Query executed successfully
+2025-08-04 12:38:56,041 - excel_agent.src.api.main - INFO - status:24 - Status endpoint called
